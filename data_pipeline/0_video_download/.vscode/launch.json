@@ -1,0 +1,50 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Debug download_clips",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "/home/work/.local/TalkVid/data_pipeline/0_video_download/download_clips.py",
+            "python": "/home/work/.local/miniconda3/envs/talkvid-dl/bin/python",
+            "args": [
+                "--input=/home/work/.local/TalkVid/TalkVid_Data/data/test_video_clips.json",
+                "--output=/home/work/.local/TalkVid/TalkVid_Data/clips_output",
+                "--workers=1",
+                "--cookies=/home/work/.local/TalkVid/data_pipeline/0_video_download/cookies.txt"
+            ],
+            "console": "integratedTerminal",
+            "cwd": "/home/work/.local/TalkVid/data_pipeline/0_video_download",
+            "env": {
+                "PYTHONPATH": "/home/work/.local/TalkVid/data_pipeline/0_video_download",
+                "CUDA_VISIBLE_DEVICES": "0",
+                "PYTEST_ADDOPTS": "--no-conv"
+            },
+            "justMyCode": false
+        },
+        {
+            "name": "Python: Debug download_clips_final",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "/home/work/.local/TalkVid/data_pipeline/0_video_download/download_clips_final.py",
+            "python": "/home/work/.local/miniconda3/envs/talkvid-dl/bin/python",
+            "args": [
+                "--input=/home/work/.local/TalkVid/TalkVid_Data/data/test_video_clips.json",
+                "--output=/home/work/.local/TalkVid/TalkVid_Data/clips_output",
+                "--workers=1",
+                "--cookies=/home/work/.local/TalkVid/data_pipeline/0_video_download/cookies.txt"
+            ],
+            "console": "integratedTerminal",
+            "cwd": "/home/work/.local/TalkVid/data_pipeline/0_video_download",
+            "env": {
+                "PYTHONPATH": "/home/work/.local/TalkVid/data_pipeline/0_video_download",
+                "CUDA_VISIBLE_DEVICES": "0",
+                "PYTEST_ADDOPTS": "--no-conv"
+            },
+            "justMyCode": false
+        }
+    ]
+}

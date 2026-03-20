@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(python3:*)",
+      "Bash(conda env:*)",
+      "Bash(conda run:*)",
+      "Bash(which google-chrome:*)",
+      "Bash(lsb_release -a 2>&1)",
+      "Bash(which node:*)",
+      "Bash(sudo -n echo \"has sudo\" 2>&1)",
+      "Bash(which nordvpn:*)",
+      "Bash(curl:*)",
+      "Bash(sudo DEBIAN_FRONTEND=noninteractive apt-get install -y nordvpn 2>&1)",
+      "Bash(sudo systemctl:*)",
+      "Bash(sudo /etc/init.d/nordvpn start 2>&1)",
+      "Bash(sleep:*)",
+      "Bash(sudo usermod:*)",
+      "Bash(python:*)",
+      "Bash(ls:*)",
+      "Bash(pip install:*)",
+      "Bash(cat:*)",
+      "Bash(ffmpeg:*)"
+    ]
+  }
+}

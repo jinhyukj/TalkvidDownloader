@@ -450,6 +450,22 @@ def download_with_ytdlp(
 
     # 1) 先流式解析 + 聚合到内存（url -> list[(start,end)])
     # 如需避免占内存，可把此处换成“按 URL 写临时文件，二次读取”的两阶段策略。
+    """
+      {
+      "https://www.youtube.com/watch?v=dQw4w9WgXcQ": [
+          (0.100, 22.756),
+          (31.498, 39.907),
+          (89.790, 97.431),
+      ],
+      "https://www.youtube.com/watch?v=abc123xyz": [
+          (48.633, 84.133),
+          (85.200, 100.900),
+      ],
+      "https://youtu.be/xyz789": [
+          (451.968, 462.237),
+      ],
+    }
+    """
     url2segments: Dict[str, List[Tuple[float, float]]] = defaultdict(list)
 
     count = 0
@@ -727,6 +743,19 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> None:
     ensure_ffmpeg()
+    """
+    args.input          # required, no default → user must provide
+    args.output         # required, no default → user must provide
+    args.mode           # "ytdlp" (only option)
+    args.limit          # None (download everything)
+    args.workers        # 4
+    args.cookies        # "./cookies.txt" (cwd)
+    args.browser        # None
+    args.extractor_args # None
+    args.js_runtimes    # "node"
+    args.remote_components  # "ejs:github"
+    args.cleanup        # False
+    """
     args = parse_args()
     print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] Start downloading with yt-dlp")
 
@@ -747,5 +776,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
-

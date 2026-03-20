@@ -5,3 +5,11 @@ pretrained_model/
 logs/
 exp/
 mlruns/
+TalkVid_Data/
+*.mp4
+*.webm
+cookies.txt
+live_cookies.txt
+
+data_pipeline/0_video_download/download_clips_v2.py
+data_pipeline/0_video_download/download_clips_v2_original.py
